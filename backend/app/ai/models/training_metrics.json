@@ -1,0 +1,115 @@
+{
+  "model_type": "XGBoost Classifier",
+  "trained_at": "2026-05-11T15:33:29.835856Z",
+  "n_features": 116,
+  "accuracy": 0.9925,
+  "f1_macro": 0.9896039482873619,
+  "f1_weighted": 0.9924903284367601,
+  "confusion_matrix": [
+    [
+      492,
+      2,
+      7
+    ],
+    [
+      1,
+      150,
+      1
+    ],
+    [
+      0,
+      1,
+      946
+    ]
+  ],
+  "n_test_samples": 1600,
+  "top_20_features": [
+    {
+      "feature": "rav_per_person",
+      "importance": 0.10613330453634262
+    },
+    {
+      "feature": "divorcing",
+      "importance": 0.06990969181060791
+    },
+    {
+      "feature": "rdc_undeclared_credit_payments",
+      "importance": 0.06699185818433762
+    },
+    {
+      "feature": "recidivous",
+      "importance": 0.06250607967376709
+    },
+    {
+      "feature": "coborrower_rdc_undeclared_credit_payments",
+      "importance": 0.06000189483165741
+    },
+    {
+      "feature": "parental_leave",
+      "importance": 0.059497665613889694
+    },
+    {
+      "feature": "taeap",
+      "importance": 0.0536201037466526
+    },
+    {
+      "feature": "has_special_case",
+      "importance": 0.05314396694302559
+    },
+    {
+      "feature": "household_size",
+      "importance": 0.045023247599601746
+    },
+    {
+      "feature": "coborrower_rdc_payment_rejections_3m",
+      "importance": 0.041491858661174774
+    },
+    {
+      "feature": "rav",
+      "importance": 0.0338161326944828
+    },
+    {
+      "feature": "rdc_gambling_detected",
+      "importance": 0.028949664905667305
+    },
+    {
+      "feature": "banking_records",
+      "importance": 0.025091644376516342
+    },
+    {
+      "feature": "is_france",
+      "importance": 0.022885240614414215
+    },
+    {
+      "feature": "rdc_salary_advance_detected",
+      "importance": 0.021699557080864906
+    },
+    {
+      "feature": "fragility_score",
+      "importance": 0.02157483622431755
+    },
+    {
+      "feature": "nb_incidents_3m",
+      "importance": 0.02062339521944523
+    },
+    {
+      "feature": "total_household_salary",
+      "importance": 0.014683378860354424
+    },
+    {
+      "feature": "is_tenant",
+      "importance": 0.013739543035626411
+    },
+    {
+      "feature": "consolidation_payment_excl_insurance",
+      "importance": 0.013462637551128864
+    }
+  ],
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8
+  }
+}

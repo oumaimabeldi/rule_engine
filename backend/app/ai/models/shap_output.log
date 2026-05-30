@@ -1,0 +1,130 @@
+Database connected successfully!
+======================================================================
+  SPRINT 1C — SHAP EXPLAINER
+======================================================================
+
+  Chargement du modèle XGBoost...
+    ✅ Modèle chargé : 116 features
+
+  Préparation des données...
+  Données brutes : 8000 dossiers × 106 colonnes
+  Encoding catégoriel : +20 colonnes binaires créées
+  Encoding booléens : 26 colonnes converties en 0/1
+  Valeurs manquantes restantes : 16509
+  Features dérivées : +7 colonnes créées
+    → rdc_expense_ratio, capital_to_income_ratio,
+       cob_rdc_expense_ratio, gain_ratio,
+       is_cdi_senior, fragility_score, has_special_case
+  Colonnes supprimées : 16
+    ✅ 8000 dossiers prêts
+
+  Création de l'explainer SHAP...
+    ✅ TreeExplainer créé
+
+  Calcul SHAP global sur 500 dossiers...
+
+  TOP 15 features les plus influentes (SHAP global) :
+     1. rav_per_person                           1.0561  ████████████████████████████████████████████████████
+     2. taeap                                    0.8614  ███████████████████████████████████████████
+     3. rdc_undeclared_credit_payments           0.2671  █████████████
+     4. recidivous                               0.2582  ████████████
+     5. has_special_case                         0.2191  ██████████
+     6. coborrower_rdc_undeclared_credit_payments 0.1940  █████████
+     7. coborrower_rdc_payment_rejections_3m     0.1664  ████████
+     8. rav                                      0.1600  ████████
+     9. fragility_score                          0.1459  ███████
+    10. tenure_months                            0.0765  ███
+    11. warranty_fees                            0.0632  ███
+    12. household_size                           0.0588  ██
+    13. rdc_intervention_fees_per_month          0.0579  ██
+    14. rdc_monthly_cash_deposits_avg            0.0564  ██
+    15. other_expenses                           0.0549  ██
+
+    ✅ Importance globale sauvegardée : /app/app/ai/models/shap_global_importance.json
+
+  ============================================================
+  EXEMPLES D'EXPLICATIONS LOCALES
+  ============================================================
+
+  📋 EXEMPLE 1 — Dossier ACCEPTED (index 0)
+
+============================================================
+  PRÉDICTION : ACCEPTED
+  Probabilités :
+    REJECTED   :   4.0%  █
+    PENDING    :   0.5%  
+    ACCEPTED   :  95.5%  ████████████████████████████
+
+  Score de base : -0.294
+
+  ✅ Top features POSITIVES (qui ont poussé vers ACCEPTED) :
+    + rav_per_person                           =    3281.16   (impact +0.685)
+    + taeap                                    =       3.82   (impact +0.454)
+    + recidivous                               =       0.00   (impact +0.267)
+    + rdc_undeclared_credit_payments           =       0.00   (impact +0.264)
+    + has_special_case                         =       0.00   (impact +0.222)
+
+  ⚠️  Top features NÉGATIVES (qui ont poussé contre) :
+    - rdc_monthly_cash_deposits_avg            =     281.67   (impact -0.191)
+    - tenure_months                            =     130.00   (impact -0.120)
+    - income_tax_monthly                       =     117.87   (impact -0.113)
+    - total_loan_cost                          =     219.28   (impact -0.096)
+    - property_income_net                      =    1724.21   (impact -0.076)
+============================================================
+
+  📋 EXEMPLE 2 — Dossier REJECTED (index 2)
+
+============================================================
+  PRÉDICTION : REJECTED
+  Probabilités :
+    REJECTED   : 100.0%  █████████████████████████████
+    PENDING    :   0.0%  
+    ACCEPTED   :   0.0%  
+
+  Score de base : 0.208
+
+  ✅ Top features POSITIVES (qui ont poussé vers REJECTED) :
+    + rav_per_person                           =     393.92   (impact +2.763)
+    + taeap                                    =      55.32   (impact +2.396)
+    + rav                                      =     787.84   (impact +0.440)
+    + other_expenses                           =      26.19   (impact +0.152)
+    + total_household_salary                   =    2729.37   (impact +0.087)
+
+  ⚠️  Top features NÉGATIVES (qui ont poussé contre) :
+    - age_at_end_of_loan                       =      45.00   (impact -0.083)
+    - fragility_score                          =       0.00   (impact -0.069)
+    - rdc_expense_ratio                        =       0.71   (impact -0.062)
+    - household_size                           =       2.00   (impact -0.062)
+    - cash_request                             =       0.00   (impact -0.045)
+============================================================
+
+  📋 EXEMPLE 3 — Dossier PENDING (index 3)
+
+============================================================
+  PRÉDICTION : PENDING
+  Probabilités :
+    REJECTED   :   0.1%  
+    PENDING    :  99.3%  █████████████████████████████
+    ACCEPTED   :   0.6%  
+
+  Score de base : 0.078
+
+  ✅ Top features POSITIVES (qui ont poussé vers PENDING) :
+    + recidivous                               =       1.00   (impact +4.339)
+    + rav_per_person                           =    1214.91   (impact +0.098)
+    + rav                                      =    4859.63   (impact +0.045)
+    + total_household_salary                   =    6150.92   (impact +0.038)
+    + other_expenses                           =      32.21   (impact +0.036)
+
+  ⚠️  Top features NÉGATIVES (qui ont poussé contre) :
+    - rdc_undeclared_credit_payments           =       0.00   (impact -0.316)
+    - has_special_case                         =       0.00   (impact -0.254)
+    - coborrower_rdc_undeclared_credit_payments =       0.00   (impact -0.206)
+    - coborrower_rdc_payment_rejections_3m     =       0.00   (impact -0.192)
+    - taeap                                    =       3.73   (impact -0.171)
+============================================================
+
+======================================================================
+  SHAP EXPLAINER PRÊT ✅
+  Prochaine étape : Endpoint /ai/score (Sprint 1D)
+======================================================================

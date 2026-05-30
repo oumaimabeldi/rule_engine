@@ -1,0 +1,29 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+email-validator>=2.0.0
+python-dotenv
+openai
+langchain
+json-logic
+alembic
+python-jose
+pydantic-settings>=2.0.0
+passlib>=1.7.4
+bcrypt==3.2.2
+python-multipart>=0.0.5
+# ML / Data
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+faker
+# Tests
+pytest>=8.0.0
+httpx>=0.27.0
+# Mlflow
+mlflow==2.17.2
+apscheduler==3.10.4

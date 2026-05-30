@@ -1,0 +1,466 @@
+[
+  {
+    "feature": "rav_per_person",
+    "importance": 1.0561012029647827
+  },
+  {
+    "feature": "taeap",
+    "importance": 0.8613588213920593
+  },
+  {
+    "feature": "rdc_undeclared_credit_payments",
+    "importance": 0.2670504152774811
+  },
+  {
+    "feature": "recidivous",
+    "importance": 0.2582198977470398
+  },
+  {
+    "feature": "has_special_case",
+    "importance": 0.21908780932426453
+  },
+  {
+    "feature": "coborrower_rdc_undeclared_credit_payments",
+    "importance": 0.19397205114364624
+  },
+  {
+    "feature": "coborrower_rdc_payment_rejections_3m",
+    "importance": 0.166390061378479
+  },
+  {
+    "feature": "rav",
+    "importance": 0.1600233018398285
+  },
+  {
+    "feature": "fragility_score",
+    "importance": 0.14590443670749664
+  },
+  {
+    "feature": "tenure_months",
+    "importance": 0.07652007043361664
+  },
+  {
+    "feature": "warranty_fees",
+    "importance": 0.06318910419940948
+  },
+  {
+    "feature": "household_size",
+    "importance": 0.058841221034526825
+  },
+  {
+    "feature": "rdc_intervention_fees_per_month",
+    "importance": 0.05788721144199371
+  },
+  {
+    "feature": "rdc_monthly_cash_deposits_avg",
+    "importance": 0.05642351135611534
+  },
+  {
+    "feature": "other_expenses",
+    "importance": 0.05490027368068695
+  },
+  {
+    "feature": "income_tax_monthly",
+    "importance": 0.053216155618429184
+  },
+  {
+    "feature": "cash_request",
+    "importance": 0.05038810148835182
+  },
+  {
+    "feature": "credit_insurance_cost",
+    "importance": 0.04899020493030548
+  },
+  {
+    "feature": "coborrower_age",
+    "importance": 0.046497732400894165
+  },
+  {
+    "feature": "consolidation_payment_excl_insurance",
+    "importance": 0.04599401727318764
+  },
+  {
+    "feature": "total_household_salary",
+    "importance": 0.04516717419028282
+  },
+  {
+    "feature": "banking_records",
+    "importance": 0.039717692881822586
+  },
+  {
+    "feature": "capital_to_income_ratio",
+    "importance": 0.036562852561473846
+  },
+  {
+    "feature": "is_cadre",
+    "importance": 0.03640740364789963
+  },
+  {
+    "feature": "rdc_rent_discrepancy_pct",
+    "importance": 0.03526024520397186
+  },
+  {
+    "feature": "rdc_expense_ratio",
+    "importance": 0.035040754824876785
+  },
+  {
+    "feature": "is_france",
+    "importance": 0.03469518572092056
+  },
+  {
+    "feature": "property_tax_monthly",
+    "importance": 0.0332895889878273
+  },
+  {
+    "feature": "rdc_total_expenses_3m",
+    "importance": 0.03272191435098648
+  },
+  {
+    "feature": "household_expenses",
+    "importance": 0.032613374292850494
+  },
+  {
+    "feature": "rdc_negative_balance_days_max",
+    "importance": 0.031657446175813675
+  },
+  {
+    "feature": "age_at_end_of_loan",
+    "importance": 0.030297905206680298
+  },
+  {
+    "feature": "teav",
+    "importance": 0.02761457860469818
+  },
+  {
+    "feature": "monthly_salary",
+    "importance": 0.027447493746876717
+  },
+  {
+    "feature": "total_loan_cost",
+    "importance": 0.026965832337737083
+  },
+  {
+    "feature": "cob_rdc_expense_ratio",
+    "importance": 0.025792811065912247
+  },
+  {
+    "feature": "rdc_total_income_3m",
+    "importance": 0.023167019709944725
+  },
+  {
+    "feature": "property_value",
+    "importance": 0.022536562755703926
+  },
+  {
+    "feature": "rdc_monthly_bank_fees_avg",
+    "importance": 0.021621793508529663
+  },
+  {
+    "feature": "total_amount_to_buyback",
+    "importance": 0.021385692059993744
+  },
+  {
+    "feature": "monthly_net_gain",
+    "importance": 0.021075094118714333
+  },
+  {
+    "feature": "nb_incidents_3m",
+    "importance": 0.01888762041926384
+  },
+  {
+    "feature": "current_credits_count",
+    "importance": 0.018152426928281784
+  },
+  {
+    "feature": "housing_tax_monthly",
+    "importance": 0.016976581886410713
+  },
+  {
+    "feature": "gain_ratio",
+    "importance": 0.015748145058751106
+  },
+  {
+    "feature": "consolidation_payment_with_insurance",
+    "importance": 0.015598940663039684
+  },
+  {
+    "feature": "mortgage_ratio",
+    "importance": 0.015290144830942154
+  },
+  {
+    "feature": "property_income_net",
+    "importance": 0.01525892037898302
+  },
+  {
+    "feature": "age",
+    "importance": 0.014575954526662827
+  },
+  {
+    "feature": "monthly_rent",
+    "importance": 0.01289285160601139
+  },
+  {
+    "feature": "is_cdi_senior",
+    "importance": 0.011379173025488853
+  },
+  {
+    "feature": "loan_duration_months",
+    "importance": 0.011108534410595894
+  },
+  {
+    "feature": "annual_net_gain",
+    "importance": 0.01086908858269453
+  },
+  {
+    "feature": "coborrower_credits_included",
+    "importance": 0.01065637543797493
+  },
+  {
+    "feature": "ira_fees",
+    "importance": 0.010312470607459545
+  },
+  {
+    "feature": "coborrower_tenure_months",
+    "importance": 0.01006334088742733
+  },
+  {
+    "feature": "annual_rate",
+    "importance": 0.009460709057748318
+  },
+  {
+    "feature": "divorcing",
+    "importance": 0.00892289076000452
+  },
+  {
+    "feature": "sum_current_payments_with_insurance",
+    "importance": 0.008881344459950924
+  },
+  {
+    "feature": "coborrower_rdc_total_income_3m",
+    "importance": 0.008584138005971909
+  },
+  {
+    "feature": "is_celibataire",
+    "importance": 0.00799541175365448
+  },
+  {
+    "feature": "coborrower_rdc_negative_balance_days_max",
+    "importance": 0.0073934257961809635
+  },
+  {
+    "feature": "coborrower_monthly_salary",
+    "importance": 0.007363754790276289
+  },
+  {
+    "feature": "total_outstanding_capital",
+    "importance": 0.007258989382535219
+  },
+  {
+    "feature": "eligible_credits_count",
+    "importance": 0.007173503283411264
+  },
+  {
+    "feature": "rdc_salary_advance_detected",
+    "importance": 0.007010849192738533
+  },
+  {
+    "feature": "is_employe",
+    "importance": 0.004773278720676899
+  },
+  {
+    "feature": "parental_leave",
+    "importance": 0.004708725959062576
+  },
+  {
+    "feature": "coborrower_rdc_total_expenses_3m",
+    "importance": 0.003796266159042716
+  },
+  {
+    "feature": "cob_is_cdi",
+    "importance": 0.003437286475673318
+  },
+  {
+    "feature": "is_divorce",
+    "importance": 0.0029696610290557146
+  },
+  {
+    "feature": "is_cdi",
+    "importance": 0.002693564398214221
+  },
+  {
+    "feature": "is_tenant",
+    "importance": 0.002520923735573888
+  },
+  {
+    "feature": "is_marie",
+    "importance": 0.0017080119578167796
+  },
+  {
+    "feature": "rdc_gambling_detected",
+    "importance": 0.0014203840401023626
+  },
+  {
+    "feature": "has_property",
+    "importance": 0.0010939626954495907
+  },
+  {
+    "feature": "is_fonctionnaire",
+    "importance": 0.0010150636080652475
+  },
+  {
+    "feature": "coborrower_rdc_count",
+    "importance": 0.0007094636675901711
+  },
+  {
+    "feature": "rdc_payment_rejections_3m",
+    "importance": 0.0005366020486690104
+  },
+  {
+    "feature": "is_owner",
+    "importance": 0.0005159039865247905
+  },
+  {
+    "feature": "has_mortgage_credit",
+    "importance": 0.0002889387833420187
+  },
+  {
+    "feature": "alimony_received",
+    "importance": 0.00026794851874001324
+  },
+  {
+    "feature": "coborrower_nb_overdue_credits",
+    "importance": 0.00023829560086596757
+  },
+  {
+    "feature": "is_hosted",
+    "importance": 0.00015054956020321697
+  },
+  {
+    "feature": "alimony_paid",
+    "importance": 0.00011437242937972769
+  },
+  {
+    "feature": "nb_overdue_credits",
+    "importance": 7.704892777837813e-05
+  },
+  {
+    "feature": "loa_lld_monthly",
+    "importance": 4.905550667899661e-05
+  },
+  {
+    "feature": "address_complete",
+    "importance": 0.0
+  },
+  {
+    "feature": "id_valid",
+    "importance": 0.0
+  },
+  {
+    "feature": "on_maternity_leave",
+    "importance": 0.0
+  },
+  {
+    "feature": "nb_months_consistent",
+    "importance": 0.0
+  },
+  {
+    "feature": "salary_payslip_consistent",
+    "importance": 0.0
+  },
+  {
+    "feature": "salary_rdc_consistent",
+    "importance": 0.0
+  },
+  {
+    "feature": "has_coborrower",
+    "importance": 0.0
+  },
+  {
+    "feature": "coborrower_rdc_salary_advance_detected",
+    "importance": 0.0
+  },
+  {
+    "feature": "disputed_loans",
+    "importance": 0.0
+  },
+  {
+    "feature": "banking_suspension",
+    "importance": 0.0
+  },
+  {
+    "feature": "excessive_debt_file",
+    "importance": 0.0
+  },
+  {
+    "feature": "overdue_bailiff",
+    "importance": 0.0
+  },
+  {
+    "feature": "overdue_bailiff_amount",
+    "importance": 0.0
+  },
+  {
+    "feature": "overdue_tax_returns",
+    "importance": 0.0
+  },
+  {
+    "feature": "rdc_count",
+    "importance": 0.0
+  },
+  {
+    "feature": "insurance_annual_rate",
+    "importance": 0.0
+  },
+  {
+    "feature": "all_credits_have_amortization",
+    "importance": 0.0
+  },
+  {
+    "feature": "crd_consistent_with_amortization",
+    "importance": 0.0
+  },
+  {
+    "feature": "total_crd_matches_transmitted",
+    "importance": 0.0
+  },
+  {
+    "feature": "monthly_insurance_premium",
+    "importance": 0.0
+  },
+  {
+    "feature": "is_veuf",
+    "importance": 0.0
+  },
+  {
+    "feature": "is_cdd",
+    "importance": 0.0
+  },
+  {
+    "feature": "is_independant",
+    "importance": 0.0
+  },
+  {
+    "feature": "is_retraite",
+    "importance": 0.0
+  },
+  {
+    "feature": "is_ouvrier",
+    "importance": 0.0
+  },
+  {
+    "feature": "is_liberal",
+    "importance": 0.0
+  },
+  {
+    "feature": "cob_is_fonctionnaire",
+    "importance": 0.0
+  },
+  {
+    "feature": "cob_is_retraite",
+    "importance": 0.0
+  },
+  {
+    "feature": "cob_is_independant",
+    "importance": 0.0
+  }
+]
